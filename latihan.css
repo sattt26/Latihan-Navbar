@@ -1,0 +1,42 @@
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.profile-container {
+	background-color: brown;
+	padding: 30px;
+	border-radius:12px;
+	box-shadow: 0 4px 15px rgba (0,0,0,1);
+	width: 300px;
+	text-align: left;
+
+
+.info-label {
+	width:100px;
+	display: inline-block;
+	color: #333;
+	font-weight:bold
+}
+a {
+	display: inline-block;
+	background-color: #007bff;
+	color: white
+	padding: 30px 40px;
+	border-radius: 3px;
+	margin-top: 10px;
+	text-decoration: none;
+}
+
+.profil-info {
+	line-height: 25px;
+	margin-bottom: 10px;
+	
+}
+
+img {
+	border-radius: 50%;
+	object-fit: cover;
+	border: 3px solid #333;
+}
